@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pink Pagination</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#fff7fa;
+
+      height:100vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:flex-end;
+
+      padding-bottom:35px;
+    }
+
+    /* PAGINATION */
+    .pagination{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      gap:12px;
+    }
+
+    /* PREV NEXT */
+    .nav-btn{
+      text-decoration:none;
+
+      background:white;
+
+      color:#ff5ca8;
+
+      border:2px solid #ffd6e6;
+
+      padding:12px 28px;
+
+      border-radius:16px;
+
+      font-size:15px;
+      font-weight:600;
+
+      transition:0.3s;
+    }
+
+    .nav-btn:hover{
+      background:#ffe6f1;
+    }
+
+    /* PAGE NUMBER */
+    .page{
+      width:48px;
+      height:48px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-decoration:none;
+
+      background:white;
+
+      color:#ff5ca8;
+
+      border:2px solid #ffd6e6;
+
+      border-radius:14px;
+
+      font-size:15px;
+      font-weight:600;
+
+      transition:0.3s;
+    }
+
+    .page:hover{
+      background:#ffe6f1;
+    }
+
+    /* ACTIVE PAGE */
+    .page.active{
+      background:#ff5ca8;
+
+      color:white;
+
+      border:none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- PAGINATION -->
+  <div class="pagination">
+
+    <a href="#" class="nav-btn">
+      Prev
+    </a>
+
+    <a href="#" class="page">
+      1
+    </a>
+
+    <a href="#" class="page active">
+      2
+    </a>
+
+    <a href="#" class="page">
+      3
+    </a>
+
+    <a href="#" class="page">
+      4
+    </a>
+
+    <a href="#" class="nav-btn">
+      Next
+    </a>
+
+  </div>
+
+</body>
+</html>

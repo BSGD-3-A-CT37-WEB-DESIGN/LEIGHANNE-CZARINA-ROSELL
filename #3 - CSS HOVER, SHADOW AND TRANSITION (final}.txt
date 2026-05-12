@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hover Shadow Transition</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:linear-gradient(to bottom,#fff9fc,#fdeef5);
+      overflow:hidden;
+    }
+
+    /* TOP NAV */
+    .top-nav{
+      width:100%;
+      height:85px;
+
+      background:white;
+
+      display:flex;
+      align-items:center;
+      gap:16px;
+
+      padding-left:45px;
+
+      border-bottom:2px solid #ffd6e6;
+    }
+
+    .top-nav a{
+      text-decoration:none;
+
+      color:#ff5ca8;
+
+      border:2px solid #ffbfd8;
+
+      padding:12px 22px;
+
+      border-radius:40px;
+
+      background:#fff7fa;
+
+      font-size:14px;
+      font-weight:600;
+    }
+
+    /* MAIN */
+    .container{
+      width:100%;
+      height:calc(100vh - 85px);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+
+      padding:20px;
+    }
+
+    /* TEXT */
+    .mini{
+      color:#ff5ca8;
+
+      font-size:14px;
+      font-weight:700;
+
+      letter-spacing:7px;
+
+      margin-bottom:18px;
+    }
+
+    h1{
+      font-size:68px;
+      line-height:1;
+
+      color:#222;
+
+      text-align:center;
+
+      margin-bottom:22px;
+    }
+
+    h1 span{
+      color:#ff5ca8;
+    }
+
+    .desc{
+      max-width:760px;
+
+      text-align:center;
+
+      color:#777;
+
+      font-size:17px;
+      line-height:2;
+
+      margin-bottom:55px;
+    }
+
+    /* BUTTONS */
+    .buttons{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:16px;
+
+      flex-wrap:wrap;
+    }
+
+    button{
+      border:none;
+      cursor:pointer;
+
+      font-size:15px;
+
+      transition:0.3s;
+    }
+
+    /* UBER */
+    .uber{
+      width:170px;
+      height:50px;
+
+      background:black;
+      color:white;
+    }
+
+    .uber:hover{
+      opacity:0.8;
+    }
+
+    /* AMAZON */
+    .amazon{
+      width:210px;
+      height:50px;
+
+      background:rgb(255,216,20);
+
+      border-radius:40px;
+
+      color:black;
+    }
+
+    .amazon:hover{
+      background:rgb(245,205,3);
+    }
+
+    /* GITHUB */
+    .github{
+      width:150px;
+      height:50px;
+
+      background:rgb(46,164,79);
+      color:white;
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    .github:hover{
+      box-shadow:0 5px 12px rgba(0,0,0,0.2);
+    }
+
+    /* BOOTSTRAP */
+    .bootstrap{
+      width:170px;
+      height:50px;
+
+      background:rgb(121,82,179);
+      color:white;
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    .bootstrap:hover{
+      opacity:0.9;
+    }
+
+    /* DOWNLOAD */
+    .download{
+      width:160px;
+      height:50px;
+
+      background:white;
+      color:rgb(108,117,125);
+
+      border:1px solid rgb(108,117,125);
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    .download:hover{
+      background:rgb(108,117,125);
+      color:white;
+    }
+
+    /* LINKEDIN */
+    .linkedin{
+      width:290px;
+      height:52px;
+
+      background:rgb(10,102,194);
+      color:white;
+
+      border-radius:40px;
+
+      font-weight:600;
+    }
+
+    .linkedin:hover{
+      background:rgb(2,70,138);
+    }
+
+    /* SAVE */
+    .save{
+      width:120px;
+      height:52px;
+
+      background:white;
+      color:rgb(10,102,194);
+
+      border:2px solid rgb(10,102,194);
+
+      border-radius:40px;
+
+      font-weight:600;
+    }
+
+    .save:hover{
+      background:rgb(220,240,255);
+      border-width:3px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+
+    <a href="#">Act 2 - CSS Basic</a>
+
+    <a href="#">Act 3 - Hover & Shadow</a>
+
+    <a href="#">Act 4 - Image & Audio</a>
+
+    <a href="#">Act 5 - Hero</a>
+
+  </div>
+
+  <!-- MAIN -->
+  <div class="container">
+
+    <div class="mini">
+      ACTIVITY 4 • HTML CSS
+    </div>
+
+    <h1>
+      Hover, <span>Shadow</span><br>
+      & Transition
+    </h1>
+
+    <div class="desc">
+      Interactive CSS button effects using hover, box-shadow, opacity,
+      transitions, and smooth animations for modern web design.
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+
+      <button class="uber">
+        Request now
+      </button>
+
+      <button class="amazon">
+        Add to cart
+      </button>
+
+      <button class="github">
+        Sign up
+      </button>
+
+      <button class="bootstrap">
+        Get started
+      </button>
+
+      <button class="download">
+        Download
+      </button>
+
+      <button class="linkedin">
+        Apply on company website
+      </button>
+
+      <button class="save">
+        Save
+      </button>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

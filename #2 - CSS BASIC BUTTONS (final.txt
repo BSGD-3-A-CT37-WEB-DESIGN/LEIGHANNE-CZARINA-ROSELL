@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Activity 3 - CSS Buttons</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:linear-gradient(to bottom,#fff9fc,#fdeef5);
+      overflow:hidden;
+    }
+
+    /* TOP NAV */
+    .top-nav{
+      width:100%;
+      height:85px;
+
+      background:white;
+
+      display:flex;
+      align-items:center;
+      gap:16px;
+
+      padding-left:45px;
+
+      border-bottom:2px solid #ffd6e6;
+    }
+
+    .top-nav a{
+      text-decoration:none;
+
+      color:#ff5ca8;
+
+      border:2px solid #ffbfd8;
+
+      padding:12px 22px;
+
+      border-radius:40px;
+
+      background:#fff7fa;
+
+      font-size:14px;
+      font-weight:600;
+    }
+
+    /* MAIN */
+    .container{
+      width:100%;
+      height:calc(100vh - 85px);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+
+      padding:20px;
+    }
+
+    /* TEXT */
+    .mini{
+      color:#ff5ca8;
+
+      font-size:14px;
+      font-weight:700;
+
+      letter-spacing:7px;
+
+      margin-bottom:18px;
+    }
+
+    h1{
+      font-size:68px;
+      line-height:1;
+
+      color:#222;
+
+      text-align:center;
+
+      margin-bottom:22px;
+    }
+
+    h1 span{
+      color:#ff5ca8;
+    }
+
+    .desc{
+      max-width:720px;
+
+      text-align:center;
+
+      color:#777;
+
+      font-size:17px;
+      line-height:2;
+
+      margin-bottom:55px;
+    }
+
+    /* BUTTONS */
+    .buttons{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:16px;
+
+      flex-wrap:wrap;
+    }
+
+    button{
+      border:none;
+      font-size:15px;
+    }
+
+    /* UBER */
+    .uber{
+      width:170px;
+      height:50px;
+
+      background:black;
+      color:white;
+    }
+
+    /* AMAZON */
+    .amazon{
+      width:210px;
+      height:50px;
+
+      background:rgb(255,216,20);
+
+      border-radius:40px;
+
+      color:black;
+    }
+
+    /* GITHUB */
+    .github{
+      width:150px;
+      height:50px;
+
+      background:rgb(46,164,79);
+      color:white;
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    /* BOOTSTRAP */
+    .bootstrap{
+      width:170px;
+      height:50px;
+
+      background:rgb(121,82,179);
+      color:white;
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    /* DOWNLOAD */
+    .download{
+      width:160px;
+      height:50px;
+
+      background:white;
+      color:rgb(108,117,125);
+
+      border:1px solid rgb(108,117,125);
+
+      border-radius:8px;
+
+      font-weight:600;
+    }
+
+    /* LINKEDIN */
+    .linkedin{
+      width:290px;
+      height:52px;
+
+      background:rgb(10,102,194);
+      color:white;
+
+      border-radius:40px;
+
+      font-weight:600;
+    }
+
+    /* SAVE */
+    .save{
+      width:120px;
+      height:52px;
+
+      background:white;
+      color:rgb(10,102,194);
+
+      border:2px solid rgb(10,102,194);
+
+      border-radius:40px;
+
+      font-weight:600;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <div class="top-nav">
+
+    <a href="#">Act 2 - CSS Basic</a>
+
+    <a href="#">Act 3 - Hover & Shadow</a>
+
+    <a href="#">Act 4 - Image & Audio</a>
+
+    <a href="#">Act 5 - Hero</a>
+
+  </div>
+
+  <!-- MAIN -->
+  <div class="container">
+
+    <div class="mini">
+      ACTIVITY 3 • HTML CSS
+    </div>
+
+    <h1>
+      CSS <span>Basic</span><br>
+      Buttons
+    </h1>
+
+    <div class="desc">
+      Beginner-friendly button designs inspired by modern websites using pure HTML and CSS with soft pink light mode aesthetics.
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+
+      <button class="uber">
+        Request now
+      </button>
+
+      <button class="amazon">
+        Add to cart
+      </button>
+
+      <button class="github">
+        Sign up
+      </button>
+
+      <button class="bootstrap">
+        Get started
+      </button>
+
+      <button class="download">
+        Download
+      </button>
+
+      <button class="linkedin">
+        Apply on company website
+      </button>
+
+      <button class="save">
+        Save
+      </button>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
